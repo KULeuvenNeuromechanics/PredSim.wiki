@@ -1,4 +1,4 @@
-# Guidelines for contributing code
+
 
 - create dedicated branch to make your changes (meaningful name!)
 preferably clone from master or master-dev
