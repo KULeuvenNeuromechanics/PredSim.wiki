@@ -25,6 +25,11 @@ function [output_1] = meaningful_function_name(input_1, input_2)
 %   example and/or refer to a unit test. 
 % 
 %
+%   References
+%   [1] cite a relevant paper if applicable
+%
+%   See also related_function_name
+%
 % INPUT:
 %   - input_1 -
 %   * brief description of input_1, including data type.
@@ -39,7 +44,7 @@ function [output_1] = meaningful_function_name(input_1, input_2)
 %   * brief description of output_1
 % 
 % Original author: (First name Last name)
-% Original date: (Using "30/May/2022" format avoids confusion) 
+% Original date: (Using "30/May/2022" format avoids confusion)
 % --------------------------------------------------------------------------
 
 % your code here %
