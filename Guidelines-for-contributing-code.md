@@ -15,7 +15,7 @@ Follow general good practices:
 - test your changes, or ask someone else to test them. Preferably create a unit test for new functions: PredSim/Tests/test_(function name)
 - **Make sure the relevant documentation (readme) is updated.**
 
-Use this template for functions:
+#### Use this template for functions:
 ```
 function [output_1] = meaningful_function_name(input_1, input_2)
 % --------------------------------------------------------------------------
