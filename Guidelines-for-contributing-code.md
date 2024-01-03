@@ -39,10 +39,7 @@ function [output_1] = meaningful_function_name(input_1, input_2)
 %   * brief description of output_1
 % 
 % Original author: (First name Last name)
-% Original date: (Using "30/May/2022" format avoids confusion)
-%
-% Last edit by: 
-% Last edit date: 
+% Original date: (Using "30/May/2022" format avoids confusion) 
 % --------------------------------------------------------------------------
 
 % your code here %
