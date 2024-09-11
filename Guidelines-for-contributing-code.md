@@ -68,7 +68,6 @@ Make a pull request (PR) to the master branch (of this repo)
 The person making the PR is responsible to resolve any conflicts, *also if they occur after initial submission*.
 
 Responsibilities of the assignee are:
-- Posting PR in designated Slack channel.
 - Keeping track that PR gets accepted within reasonable time.
 - When approved, merge PR.
 - If PR comes from branch in this repo, delete branch after merging.
